@@ -1,0 +1,20 @@
+2026-10-15 14:23:01 [ERROR] 192.168.1.5 - Database connection failed
+2026-10-15 14:24:15 [INFO] 10.0.0.12 - User login successful
+2026-10-15 14:25:30 [ERROR] 192.168.1.5 - Timeout
+2026-10-15 14:26:10 [WARNING] 192.168.1.8 - High memory usage
+2026-10-15 14:27:04 [INFO] 10.0.0.15 - Request completed successfully
+2026-10-15 14:28:42 [ERROR] 192.168.1.5 - Database query failed
+2026-10-15 14:29:11 [INFO] 10.0.0.12 - User logout successful
+2026-10-15 14:30:08 [WARNING] 192.168.1.8 - Disk space running low
+2026-10-15 14:31:25 [ERROR] 10.0.0.20 - Connection refused
+2026-10-15 14:32:19 [INFO] 192.168.1.5 - Database connection restored
+2026-10-15 14:33:37 [INFO] 10.0.0.15 - Configuration loaded
+2026-10-15 14:34:12 [WARNING] 10.0.0.20 - Slow response detected
+2026-10-15 14:35:46 [ERROR] 192.168.1.5 - Request timeout
+2026-10-15 14:36:03 [INFO] 10.0.0.12 - Session created
+2026-10-15 14:37:29 [ERROR] 10.0.0.20 - Service unavailable
+2026-10-15 14:38:14 [WARNING] 192.168.1.8 - CPU usage above threshold
+2026-10-15 14:39:51 [INFO] 10.0.0.15 - Health check passed
+2026-10-15 14:40:09 [ERROR] 192.168.1.8 - File read failed
+2026-10-15 14:41:22 [INFO] 10.0.0.20 - Service restarted
+2026-10-15 14:42:56 [INFO] 192.168.1.5 - Backup completed successfully
