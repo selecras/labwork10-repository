@@ -13,11 +13,11 @@ def get_students(path: str = "grades.txt") -> dict[int, dict[str, int]]:
 
 def main():
     students = tuple(get_students().values())
-    avg = sum(student['grade'] for student in students) / len(students)
-    a_students = len([student for student in students if student['grade'] == 5])
+    avg = sum(student["grade"] for student in students) / len(students)
+    a_students = len([student for student in students if student["grade"] == 5])
     print(f"Средний балл класса: {avg:.2f}")
     print(f"Количество отличников: {a_students}")
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

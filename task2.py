@@ -18,7 +18,7 @@ def analyze_numbers(filename: str) -> dict:
         "sum": sum(numbers),
         "average": sum(numbers) / len(numbers),
         "max": max(numbers),
-        "min": min(numbers)
+        "min": min(numbers),
     }
 
 

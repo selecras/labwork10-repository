@@ -1,4 +1,6 @@
-def safe_read(path: str, encoding: str="utf-8") -> tuple[list[str] | None, Exception | None]:
+def safe_read(
+    path: str, encoding: str = "utf-8"
+) -> tuple[list[str] | None, Exception | None]:
     try:
         with open(path, "r", encoding=encoding) as file:
             data = file.read().splitlines()
@@ -32,7 +34,7 @@ def main(path: str = "report.txt"):
             print("Неизвестная ошибка")
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
     print()
     main("abc.txt")

@@ -5,11 +5,7 @@ def analyse_logs(logs: list) -> dict[str, int] | None:
     if logs is None:
         return None
 
-    result = {
-        "ERROR": 0,
-        "WARNING": 0,
-        "INFO": 0
-    }
+    result = {"ERROR": 0, "WARNING": 0, "INFO": 0}
 
     for log in logs:
         if "ERROR" in log:
@@ -49,7 +45,5 @@ def main():
     print("Запись в файл не удалась")
 
 
-
-
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

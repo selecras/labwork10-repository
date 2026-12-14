@@ -8,7 +8,7 @@ def get_logs(path: str = "app.log") -> list[str] | None:
     return data
 
 
-def analyse_logs(logs: list, keyword: str="ERROR") -> list[str] | None:
+def analyse_logs(logs: list, keyword: str = "ERROR") -> list[str] | None:
     if logs is None:
         return None
 
@@ -28,5 +28,5 @@ def main() -> None:
         print(i)
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
